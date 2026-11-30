@@ -7,9 +7,9 @@ A finance dashboard UI built with Flutter that re-lays out for **mobile, tablet 
 
 ## Demo
 
-https://github.com/eslamahmedfahmy/adaptive_dashboard/raw/main/docs/adaptive-demo.mp4
+![Adaptive demo](docs/adaptive-demo.gif)
 
-The clip is a web build whose browser window is resized from 1500 px down to 360 px and back. [`docs/adaptive-demo.mp4`](docs/adaptive-demo.mp4)
+The clip is a web build whose browser window is resized from 1500 px down to 360 px and back.
 
 | Desktop (1440 px) | Tablet (1000 px) |
 | --- | --- |
@@ -83,7 +83,7 @@ What was **not** verified:
 - Updated to current Flutter and refreshed dependencies (`flutter_bloc` 9, `fl_chart` 1.x), and fixed deprecation warnings.
 - Android moved to Kotlin DSL Gradle files and a newer Gradle wrapper.
 - Removed `device_preview`. Version 3.0.0 does not compile on current Flutter.
-- The logo slot in the drawer shows a grey image placeholder by design of the original UI.
+- The drawer's grey image placeholder was replaced by a neutral dashboard icon with the app name. It is not a brand logo.
 
 ## License
 

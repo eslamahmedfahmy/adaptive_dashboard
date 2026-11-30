@@ -1,7 +1,6 @@
-import 'package:adaptive_dashboard/common/utils/app_assets.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 
+/// A neutral logo slot: a simple dashboard mark with the app name.
 class GalleryImage extends StatelessWidget {
   const GalleryImage({super.key});
 
@@ -10,9 +9,22 @@ class GalleryImage extends StatelessWidget {
     return Container(
       height: 53,
       margin: const EdgeInsets.symmetric(horizontal: 20),
-      color: const Color(0xFFC4C4C4),
       alignment: Alignment.center,
-      child: SvgPicture.asset(AppAssets.imagesGallery),
+      child: const Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(Icons.dashboard_rounded, color: Color(0xFF4EB7F2), size: 30),
+          SizedBox(width: 8),
+          Text(
+            'Dashboard',
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.w600,
+              color: Color(0xFF064060),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
