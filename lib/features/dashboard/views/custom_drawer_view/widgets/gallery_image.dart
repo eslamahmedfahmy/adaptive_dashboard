@@ -10,20 +10,23 @@ class GalleryImage extends StatelessWidget {
       height: 53,
       margin: const EdgeInsets.symmetric(horizontal: 20),
       alignment: Alignment.center,
-      child: const Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Icon(Icons.dashboard_rounded, color: Color(0xFF4EB7F2), size: 30),
-          SizedBox(width: 8),
-          Text(
-            'Dashboard',
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w600,
-              color: Color(0xFF064060),
+      child: const FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(Icons.dashboard_rounded, color: Color(0xFF4EB7F2), size: 30),
+            SizedBox(width: 8),
+            Text(
+              'Dashboard',
+              style: TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.w600,
+                color: Color(0xFF064060),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
