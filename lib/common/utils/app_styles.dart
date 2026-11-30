@@ -1,5 +1,5 @@
 import 'package:adaptive_dashboard/common/helpers/get_font_size.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class AppStyles {
   // Regular

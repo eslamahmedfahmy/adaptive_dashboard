@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/common/models/user_info_model.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/custom_drawer_view/widgets/user_info.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:gap/gap.dart';
 
 import '../../../../common/utils/app_assets.dart';

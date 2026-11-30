@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/features/dashboard/views/custom_drawer_view/custom_drawer_view.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/wallet_dashboard_view/wallet_dashboard_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:gap/gap.dart';
 
 import '../views/billing_dashboard_view/billing_dashboard_view.dart';

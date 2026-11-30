@@ -1,5 +1,5 @@
 import 'package:adaptive_dashboard/common/models/income_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'income_chart_cubit_state.dart';
@@ -33,7 +33,7 @@ class IncomeChartCubit extends Cubit<IncomeChartCubitState> {
     ),
   ];
 
-  touchSection({required int? touchedSectionIndex}) {
+  void touchSection({required int? touchedSectionIndex}) {
     this.touchedSectionIndex = touchedSectionIndex;
     emit(TouchSection());
   }

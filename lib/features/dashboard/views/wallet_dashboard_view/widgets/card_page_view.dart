@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/features/dashboard/cubits/card_cubit/card_cubit.dart';
 import 'package:expandable_page_view/expandable_page_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:gap/gap.dart';
 
 import 'custom_card_item.dart';

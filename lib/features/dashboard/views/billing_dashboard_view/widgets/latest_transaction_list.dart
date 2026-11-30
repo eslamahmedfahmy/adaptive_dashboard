@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/common/models/latest_transaction_model.dart';
 import 'package:adaptive_dashboard/common/utils/app_assets.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:gap/gap.dart';
 
 import 'latest_transaction_list_item.dart';
