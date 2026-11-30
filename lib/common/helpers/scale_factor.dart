@@ -1,5 +1,5 @@
 import 'package:adaptive_dashboard/common/helpers/size_config.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 double getScaleFactor(BuildContext context) {
   final width = MediaQuery.sizeOf(context).width;

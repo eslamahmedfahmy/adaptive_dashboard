@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/svg.dart';
 
 class ExpenseBodyIconsRow extends StatelessWidget {
@@ -24,7 +24,7 @@ class ExpenseBodyIconsRow extends StatelessWidget {
             width: 55,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: const Color(0xFFFAFAFA).withOpacity(0.5),
+              color: const Color(0xFFFAFAFA).withValues(alpha: 0.5),
             ),
             child: SvgPicture.asset(
               image,

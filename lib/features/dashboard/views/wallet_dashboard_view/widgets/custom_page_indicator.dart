@@ -1,7 +1,7 @@
 import 'package:adaptive_dashboard/features/dashboard/cubits/card_cubit/card_cubit.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/wallet_dashboard_view/widgets/active_page_indicator.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/wallet_dashboard_view/widgets/in_active_page_indicator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 

@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/common/utils/app_assets.dart';
 import 'package:adaptive_dashboard/features/dashboard/cubits/card_cubit/card_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'custom_card_item_bottom_column.dart';
 import 'custom_card_item_top_row.dart';

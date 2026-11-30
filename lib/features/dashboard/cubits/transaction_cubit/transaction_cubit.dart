@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/common/models/transaction_model.dart';
 import 'package:adaptive_dashboard/features/dashboard/cubits/card_cubit/card_state.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class TransactionCubit extends Cubit<TransactionCubitState> {

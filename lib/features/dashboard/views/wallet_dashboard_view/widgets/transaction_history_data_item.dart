@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/common/models/transaction_model.dart';
 import 'package:adaptive_dashboard/common/utils/app_styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:gap/gap.dart';
 
 class TransactionHistoryDataItem extends StatelessWidget {

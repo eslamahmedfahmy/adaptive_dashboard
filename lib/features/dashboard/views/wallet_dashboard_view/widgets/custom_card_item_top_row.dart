@@ -1,6 +1,6 @@
 import 'package:adaptive_dashboard/common/utils/app_assets.dart';
 import 'package:adaptive_dashboard/common/utils/app_styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:gap/gap.dart';
 

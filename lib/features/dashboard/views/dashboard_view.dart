@@ -4,7 +4,7 @@ import 'package:adaptive_dashboard/features/dashboard/layers/desktop_layout.dart
 import 'package:adaptive_dashboard/features/dashboard/layers/mobile_layout.dart';
 import 'package:adaptive_dashboard/features/dashboard/layers/tablet_layout.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/custom_drawer_view/custom_drawer_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'widgets/dashboard_app_bar.dart';
 

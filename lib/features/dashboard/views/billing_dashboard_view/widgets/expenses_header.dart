@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:adaptive_dashboard/common/utils/app_styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ExpensesHeader extends StatelessWidget {
   const ExpensesHeader({super.key});

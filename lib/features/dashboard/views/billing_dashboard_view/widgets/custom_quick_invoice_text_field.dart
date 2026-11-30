@@ -1,5 +1,5 @@
 import 'package:adaptive_dashboard/common/utils/app_styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:gap/gap.dart';
 
 class CustomQuickInvoiceTextField extends StatelessWidget {
@@ -37,7 +37,7 @@ class CustomQuickInvoiceTextField extends StatelessWidget {
     );
   }
 
-  _border() => OutlineInputBorder(
+  OutlineInputBorder _border() => OutlineInputBorder(
         borderSide: const BorderSide(
           color: Color(0XFFFAFAFA),
         ),

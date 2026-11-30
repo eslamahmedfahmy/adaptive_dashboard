@@ -1,5 +1,5 @@
 import 'package:adaptive_dashboard/common/helpers/scale_factor.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 double getFontSize(BuildContext context, double fontSize) {
   // return fontSize;

@@ -2,7 +2,7 @@ import 'package:adaptive_dashboard/features/dashboard/cubits/income_chart_cubit/
 import 'package:adaptive_dashboard/features/dashboard/cubits/income_chart_cubit/income_chart_cubit_state.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/wallet_dashboard_view/widgets/chart_circle.dart';
 import 'package:adaptive_dashboard/features/dashboard/views/wallet_dashboard_view/widgets/chart_details.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
